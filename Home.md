@@ -7,8 +7,9 @@
 
 阅读[翻译协作流程指南文档](https://github.com/cfug/flutter.cn/wiki/Translation-Workflow-with-GitHub)，开始翻译。
 
-请了解我们对翻译质量的追求，如果你的贡献过于不符合翻译要求，我们将拒绝再次审核你的稿件，请谅解。
+请了解我们对翻译质量的追求，如果你的贡献过于不符合翻译要求，我们将拒绝再次审核你的稿件，请谅解，请通过翻译讨论区 [![GitQ](https://gitq.com/badge.svg)](https://gitq.com/cfug/flutter.cn) 保持与其他志愿者的交流和讨论，并在这个 Issue 下面（可选）[完成自我介绍](https://github.com/cfug/flutter.cn/issues/3)。
 
 谢谢！
 
 CFUG 本地化团队
+
