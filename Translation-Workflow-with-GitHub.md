@@ -1,36 +1,41 @@
-# Flutter 中文文档翻译程序
+# Flutter 中文文档翻译流程
 
-目前参与项目翻译的志愿者都是技术人员，翻译程序基于 Git-Flow 进行执行
+**总任务：完成 docs/ 目录下所有 .md 文档的翻译。**
 
-目前翻译过程确认为
+## 项目参与总流程
+1. Fork 本项目
+1. 在 Issue 区认领翻译/校对/二次校对
+1. 完成翻译/校对/二次校对
+1. 发 Pull Request
+1. （可选）到 [PR 区](https://github.com/cfug/flutter.cn/pulls)协助发表评论和建议
 
-1. 翻译
+## 翻译参与总流程
 
-2. 提交
+* 认领
+* 翻译
+* 校对
+* 二次校对终审
+* 提交
 
-3. Pull Request
+### 认领
+#### 翻译认领
+1. 到 Issue 区通过搜索文档名称，无搜索结果即视为本文档可作为翻译任务认领；
+1. [发布新的 Issue](https://github.com/cfug/flutter.cn/issues/new?assignees=&labels=0.+Translation+Assigned&template=translation-process-template.md&title=%5B%E7%BF%BB%E8%AF%91%5D+%E8%B7%AF%E5%BE%84%2F%E6%96%87%E4%BB%B6%E5%90%8D.md%EF%BC%88%E8%AF%B7%E5%A4%8D%E5%88%B6%E5%AE%8C%E6%95%B4%E8%B7%AF%E5%BE%84%E5%90%8D%EF%BC%8C%E5%A6%82+flutter.cn%2Fsrc%2Fdocs%2F%2A%2A%2A.md%EF%BC%89)，按照模板格式填充详细信息，[Issue 示例](https://github.com/cfug/flutter.cn/issues/2)；
+1. Fork 项目，并在 Fork 之后的项目里完成认领任务的翻译，请参照下面翻译部分的要求进行翻译。
 
-4. Review
+#### 校对/二次校对任务认领
+1. 直接在 Issue 区通过过滤标签[1. 等待校对](https://github.com/cfug/flutter.cn/issues?q=is%3Aopen+is%3Aissue+label%3A%221.+Waiting+for+Review%22)认领校对工作，或过滤标签[2.1 校对者1完成校对](https://github.com/cfug/flutter.cn/issues?q=is%3Aopen+is%3Aissue+label%3A%222.1+Reviewer+1+Completed%22)来认领二次校对任务。
+1. 打开希望校对/二次校对的 Issue 链接，确认上方无认领校对的评论之后，在下方评论：我认领本文档校对/二次校对，即可到 PR 区开始校对工作，详见下方校对部分的翻译提示。
+1. Maintainers 会及时修改 Issue 的 Label，因为时间问题，请再次确保本 Issue 上方无其他志愿者认领的评论之后再开始工作。
 
-5. Merge
 
-以下将分别做出说明
+### 翻译
 
-## 翻译
+本项目所有涉及英文到中文转换的部分均称为**翻译**，在流程里，包含翻译、校对和二次校对。
 
-翻译指将英语原文翻译至中文的行为，目前需要注意以下原则
+请详细阅读并按照[本翻译内容要求](https://github.com/cfug/flutter.cn/wiki/Translation-Guide)、[本文档格式要求](https://github.com/cfug/flutter.cn/wiki/Translation-Spec)以及[本中文文案排版](https://github.com/cfug/flutter.cn/wiki/Chinese-Typography-Guide)作为参考，综合进行翻译。
 
-1. 尽可能精准的进行翻译
 
-2. 禁止机翻
-
-3. 确保翻译结果贴近中文表述
-
-4. 确保无错字，且排版正确
-
-5. 维护术语表
-
-## 提交
 
 在确认自己翻译的内容正确并自查完成后，按照 git commit 规范进行提交，提交需要注意以下事项
 
