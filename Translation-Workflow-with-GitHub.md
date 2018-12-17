@@ -47,8 +47,15 @@ body
 将相关 commit 提交至自己 Fork 的 Git 仓库后，发起 Pull Request。PR 过程中注意以下事项：
 
 1. 一次 PR 不要超过3个文件
-1. PR Message 简要说明更新内容
-# TODO // @inferjay
+1. PR 标题格式：
+> `[翻译完成] 路径/文件名.md（请复制完整路径名，如 flutter.cn/src/docs/***.md）`，如：[PR 标题示例](https://github.com/cfug/flutter.cn/pull/4)
+1. PR Message 内容格式： 
+
+> 翻译完成 文件名.md
+> 
+> 完成 Issue #Issue编号
+
+如：[PR message 内容示例](https://github.com/cfug/flutter.cn/pull/4)
 
 ## 我是校对者
 
