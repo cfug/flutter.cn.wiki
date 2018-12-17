@@ -4,8 +4,8 @@
 
 ## 项目参与总流程
 1. Fork 本项目
-1. 在 Issue 区认领翻译/校对/二次校对
-1. 完成翻译/校对/二次校对
+1. 在 Issue 区认领翻译/校对
+1. 完成翻译/校对
 1. 发 Pull Request
 1. （可选）到 [PR 区](https://github.com/cfug/flutter.cn/pulls)协助发表评论和建议
 
