@@ -28,42 +28,31 @@
 1. 打开希望校对/二次校对的 Issue 链接，确认上方无认领校对的评论之后，在下方评论：我认领本文档校对/二次校对，即可到 PR 区开始校对工作，详见下方校对部分的翻译提示。
 1. Maintainers 会及时修改 Issue 的 Label，因为时间问题，请再次确保本 Issue 上方无其他志愿者认领的评论之后再开始工作。
 
-
 ### 翻译
 
 本项目所有涉及英文到中文转换的部分均称为**翻译**，在流程里，包含翻译、校对和二次校对。
 
-请详细阅读并按照[本翻译内容要求](https://github.com/cfug/flutter.cn/wiki/Translation-Guide)、[本文档格式要求](https://github.com/cfug/flutter.cn/wiki/Translation-Spec)以及[本中文文案排版](https://github.com/cfug/flutter.cn/wiki/Chinese-Typography-Guide)作为参考，综合进行翻译。
-
-
-
-在确认自己翻译的内容正确并自查完成后，按照 git commit 规范进行提交，提交需要注意以下事项
-
-1. 请确保细粒度的提交，尽可能做到一个 commit 只作用于一个文档
-
-2. 确保 commit message 清晰明了，推荐使用如下模板
+1. 请详细阅读并按照[本翻译内容要求](https://github.com/cfug/flutter.cn/wiki/Translation-Guide)、[本文档格式要求](https://github.com/cfug/flutter.cn/wiki/Translation-Spec)以及[本中文文案排版](https://github.com/cfug/flutter.cn/wiki/Chinese-Typography-Guide)作为参考，综合进行翻译；
+1. 参考校对者提出的评论和修改建议，及时做出修改；
+1. 在确认自己翻译的内容正确并自查完成后，按照 git commit 规范进行提交，提交需要注意以下事项：
+  * 请确保细粒度的提交，尽可能做到一个 commit 只作用于一个文档
+  * 确保 commit message 清晰明了，推荐使用如下模板
 
 ```
 [tag] title
-
 body
-
 ```
 
 > `tag` 指操作类型，新文件的翻译为 `Create`， 更新已有翻译为 `Update` 。`Title` 固定为操作的文件名。`body` 为本次更新说明。下面为一个 commit message 示例。
 
 ```
 [Create] ABC.md
-
 * 添加 ABC 的翻译
-
 ```
 
 ```
 [Update] ABC.md
-
 * 更正中英文排版
-
 ```
 
 ## Pull Request
