@@ -2,7 +2,7 @@
 
 ## 参见样本
 
-[src/docs/resources/faq.md](/src/docs/resources/faq.md)
+[src/docs/resources/faq.md](https://github.com/cfug/flutter.cn/blob/cn/src/docs/resources/faq.md)
 
 ## 翻译语法
 
