@@ -49,7 +49,7 @@ body
 ### 进行校对
 校对者首先需要认领任务，然后在 PR 里对译者提交的内容进行校对，并以评论的方式指出。
 
-## 翻译提交（发 Pull Request）
+### 翻译提交（发 Pull Request）
 
 将相关 commit 提交至自己 Fork 的 Git 仓库后，发起 Pull Request。PR 过程中注意以下事项：
 
