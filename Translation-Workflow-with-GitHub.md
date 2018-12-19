@@ -17,9 +17,9 @@
 
 ### 进行翻译
 
-本项目所有涉及英文到中文转换的部分均称为**翻译**，在流程里，包含翻译、校对和二次校对（终审）。
+本项目所有涉及英文到中文转换的部分均称为**翻译**，但不包含文档顶部的 _**元数据**_，在流程里，包含翻译、校对和二次校对（终审）。
 
-1. 请详细阅读并按照[本翻译内容要求](https://github.com/cfug/flutter.cn/wiki/Translation-Guide)、[本文档格式要求](https://github.com/cfug/flutter.cn/wiki/Translation-Spec)以及[本中文文案排版](https://github.com/cfug/flutter.cn/wiki/Chinese-Typography-Guide)作为参考，综合进行翻译；
+1. 请详细阅读并按照[本翻译内容要求](https://github.com/cfug/flutter.cn/wiki/Translation-Guide)、[本文档格式要求](https://github.com/cfug/flutter.cn/wiki/Translation-Spec)以及[本中文文案排版](https://github.com/cfug/flutter.cn/wiki/Chinese-Typography-Guide)作为参考，综合进行翻译，_**切记不要翻译文档顶部的元数据**_，如文档元数据图示中红框标记部分：[点击查看图示](https://ws1.sinaimg.cn/bmiddle/006tNbRwly1fybuwqloz8j30pm0hm0vb.jpg)
 1. 参考校对者提出的评论和修改建议，及时做出修改；
 1. 在确认自己翻译的内容正确并自查完成后，按照 git commit 规范进行提交，提交需要注意以下事项：
   * 请确保细粒度的提交，尽可能做到一个 commit 只作用于一个文档
@@ -46,10 +46,10 @@ body
 
 将相关 commit 提交至自己 Fork 的 Git 仓库后，发起 Pull Request。PR 过程中注意以下事项：
 
-1. 一次 PR 只能一个文件
-1. PR 标题格式：
+1. 一次 PR 只能包含一个文件
+2. PR 标题格式：
 > `[翻译完成] 路径/文件名.md（请复制完整路径名，如 flutter.cn/src/docs/***.md）`，如：[PR 标题示例](https://github.com/cfug/flutter.cn/pull/4)
-1. PR Message 内容格式： 
+3. PR Message 内容格式： 
 
 > 翻译完成 文件名.md
 > 
