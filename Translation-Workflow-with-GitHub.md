@@ -19,7 +19,7 @@
 
 本项目所有涉及英文到中文转换的部分均称为**翻译**，但不包含文档顶部的 _**元数据**_，在流程里，包含翻译、校对和二次校对（终审）。
 
-1. 请详细阅读并按照[本翻译内容要求](https://github.com/cfug/flutter.cn/wiki/Translation-Guide)、[本文档格式要求](https://github.com/cfug/flutter.cn/wiki/Translation-Spec)以及[本中文文案排版](https://github.com/cfug/flutter.cn/wiki/Chinese-Typography-Guide)作为参考，综合进行翻译，_**切记不要翻译文档顶部的元数据**_，如文档元数据图示中红框标记部分：[点击查看图示](https://ws1.sinaimg.cn/bmiddle/006tNbRwly1fybuwqloz8j30pm0hm0vb.jpg)
+1. 请详细阅读并按照[本翻译内容要求](https://github.com/cfug/flutter.cn/wiki/Translation-Guide)、[本文档格式要求](https://github.com/cfug/flutter.cn/wiki/Translation-Spec)以及[本中文文案排版](https://github.com/cfug/flutter.cn/wiki/Chinese-Typography-Guide)作为参考，综合以上要求对文档正文进行翻译，_**切记不要翻译文档顶部的元数据**_，如文档元数据图示中红框标记部分：[点击查看图示](https://ws1.sinaimg.cn/bmiddle/006tNbRwly1fybuwqloz8j30pm0hm0vb.jpg)
 1. 参考校对者提出的评论和修改建议，及时做出修改；
 1. 在确认自己翻译的内容正确并自查完成后，按照 git commit 规范进行提交，提交需要注意以下事项：
   * 请确保细粒度的提交，尽可能做到一个 commit 只作用于一个文档
