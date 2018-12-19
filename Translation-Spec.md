@@ -6,15 +6,6 @@
 
 ## 翻译语法
 
-### 页面元数据
-
-直接把中文放在原文下方即可：
-
-```
-title: Flutter - Beautiful native apps in record time
-title: Flutter - 绝妙原生应用
-```
-
 ### markdown 标题、段落等
 
 直接把中文放在原文下方即可：
