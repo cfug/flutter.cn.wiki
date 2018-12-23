@@ -11,8 +11,11 @@
 
 ## 我是译者
 ### 翻译任务认领
-1. 到 Issue 区通过搜索文档名称查询任务情况，无搜索结果即视为本文档可作为翻译任务认领；
-1. [发布新的 Issue](https://github.com/cfug/flutter.cn/issues/new?assignees=&labels=0.+Translation+Assigned&template=translation-process-template.md&title=%5B%E7%BF%BB%E8%AF%91%5D+%E8%B7%AF%E5%BE%84%2F%E6%96%87%E4%BB%B6%E5%90%8D.md%EF%BC%88%E8%AF%B7%E5%A4%8D%E5%88%B6%E5%AE%8C%E6%95%B4%E8%B7%AF%E5%BE%84%E5%90%8D%EF%BC%8C%E5%A6%82+flutter.cn%2Fsrc%2Fdocs%2F%2A%2A%2A.md%EF%BC%89)，按照模板格式填充详细信息，[Issue 示例](https://github.com/cfug/flutter.cn/issues/2)；
+1. 打开 https://debug.flutter.cn 预览页面
+1. 查阅网站内尚未翻译的文档，找到文档标题旁边的 debug 按钮，如下：
+![translation process](https://user-images.githubusercontent.com/2258420/50380447-7b067480-06a2-11e9-8f43-167bd517b452.png)
+1. 两个按钮，一个是查看本页面的 .md 格式文档，一个是直接提出 issue 翻译本页面。
+1. 建议到 [Issue 区](https://github.com/cfug/flutter.cn/issues)搜索文档名称查询任务情况，无搜索结果即视为本文档可作为翻译任务认领；
 1. Fork 项目，并在 Fork 之后的项目里完成认领任务的翻译，请参照下面[翻译部分的要求](https://github.com/cfug/flutter.cn/wiki/Translation-Workflow-with-GitHub#%E8%BF%9B%E8%A1%8C%E7%BF%BB%E8%AF%91)进行翻译。
 
 ### 进行翻译
