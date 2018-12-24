@@ -1,5 +1,6 @@
-# 中文文案排版指北
-[查看最新版本](https://github.com/sparanoid/chinese-copywriting-guidelines/blob/master/README.zh-CN.md)
+# 中文文案排版指南
+
+我们的简体中文排版指南遵从[这份 Fork 过的版本](https://github.com/sparanoid/chinese-copywriting-guidelines/blob/master/README.zh-CN.md)。
 
 统一中文文案、排版的相关用法，降低团队成员之间的沟通成本，增强网站气质。
 
@@ -255,6 +256,20 @@ CSS Text Module Level 4 的 [`text-spacing`](https://www.w3.org/TR/css-text-4/#t
 对比用法：
 
 > “老师，‘有条不紊’的‘紊’是什么意思？”
+
+### 全角 / 半角括号的用法
+
+括号是用来做解释和提示用，译者在描述和翻译一个没有共识翻译的英文时，也常放在后面作为原文提示。
+
+本段探讨的是括号关于全角和半角的用法。
+
+当括号里的内容是纯英文的时候，使用半角括号，如：
+
+> 今天我们一起去了星巴克 (StarBucks) 点了一份隐藏菜单里的咖啡。
+
+当括号里的内容是纯中文和中英混合的时候，使用全角括号，如：
+
+> 使用 Flutter 可以方便的发布多平台的应用（Android 和 iOS），它对所有开发者（前端、后端、移动端）们都非常友好。
 
 ## 工具
 
