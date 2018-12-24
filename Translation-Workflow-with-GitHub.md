@@ -1,6 +1,7 @@
 # Flutter 中文文档翻译流程
 
 **总任务：完成 src/docs/ 目录下所有 .md 文档的翻译。**
+注：src/docs/catalog/samples 下的文档均无需翻译。
 
 ## 项目参与总流程
 1. Fork 本项目
