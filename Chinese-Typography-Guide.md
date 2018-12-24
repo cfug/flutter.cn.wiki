@@ -5,9 +5,8 @@
 
 Other languages:
 
-- [English](README.en.md)
+- [English](https://github.com/mzlogin/chinese-copywriting-guidelines/blob/Simplified/README.en.md)
 - [Chinese Traditional](https://github.com/sparanoid/chinese-copywriting-guidelines)
-- [Chinese Simplified](README.md)
 
 -----
 
