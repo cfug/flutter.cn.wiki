@@ -1,6 +1,6 @@
 # 中文文案排版指南
 
-我们的简体中文排版指南遵从[这份 Fork 过的版本](https://github.com/sparanoid/chinese-copywriting-guidelines/blob/master/README.zh-CN.md)。
+我们的简体中文排版指南遵从 [这份 Fork 过的版本](https://github.com/sparanoid/chinese-copywriting-guidelines/blob/master/README.zh-CN.md)。
 
 统一中文文案、排版的相关用法，降低团队成员之间的沟通成本，增强网站气质。
 
