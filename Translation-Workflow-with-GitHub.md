@@ -11,43 +11,42 @@
 1. 发 Pull Request
 1. （可选）到 [PR 区](https://github.com/cfug/flutter.cn/pulls)协助发表评论和建议
 
-## 我是译者
 ### 翻译任务认领
-1. 打开 https://debug.flutter.cn 预览页面
-1. 查阅网站内尚未翻译的文档，找到文档标题旁边的 debug 按钮，如下：
-![translation process](https://user-images.githubusercontent.com/2258420/50380447-7b067480-06a2-11e9-8f43-167bd517b452.png)
-1. 两个按钮，一个是查看本页面的 .md 格式文档，一个是直接提出 issue 翻译本页面。
-1. 建议到 [Issue 区](https://github.com/cfug/flutter.cn/issues)搜索文档名称查询任务情况，无搜索结果即视为本文档可作为翻译任务认领；
-1. Fork 项目，并在 Fork 之后的项目里完成认领任务的翻译，请参照下面[翻译部分的要求](https://github.com/cfug/flutter.cn/wiki/Translation-Workflow-with-GitHub#%E8%BF%9B%E8%A1%8C%E7%BF%BB%E8%AF%91)进行翻译。
+1. 查阅 [Issue 区](https://github.com/cfug/flutter.cn/issues)，查看待翻译任务，可以通过任务时间和文档类型等 Label 过滤任务。
+1. 确定自己的时间和内容预期之后，留言提出要认领这个任务，并给出预计完成时间。
+1. Maintainers 一般会在 24 小时之内回复，得到回复确认之后，任务认领成功。
 
 ### 进行翻译
 
-本项目所有涉及英文到中文转换的部分均称为**翻译**，但不包含文档顶部的 _**元数据**_，在流程里，包含翻译、校对和二次校对（终审）。
+本项目所有涉及英文到中文转换的部分均称为**翻译**，但不包含文档顶部的**元数据**。
 
-1. 请详细阅读并按照[本翻译内容要求](https://github.com/cfug/flutter.cn/wiki/Translation-Guide)、[本文档格式要求](https://github.com/cfug/flutter.cn/wiki/Translation-Spec)以及[本中文文案排版](https://github.com/cfug/flutter.cn/wiki/Chinese-Typography-Guide)作为参考，综合以上要求对文档正文进行翻译，_**切记不要翻译文档顶部的元数据**_，如文档元数据图示中红框标记部分：[点击查看图示](https://ws1.sinaimg.cn/bmiddle/006tNbRwly1fybuwqloz8j30pm0hm0vb.jpg)
-1. 参考校对者提出的评论和修改建议，及时做出修改；
-1. 在确认自己翻译的内容正确并自查完成后，按照 git commit 规范进行提交，提交需要注意以下事项：
+**为了保证统一的阅读体验，我们定义了自己的信、达、雅：**
+
+> 技术内容的翻译并非是在“考察”英文能力，最重要的实际是**中文表述能力**。优秀的译者会准确理解英文内容，揣摩原作者希望给读者传达的要素，然后用中文准确无误又不失优雅的表述出来。
+>所以，请：
+> #### 慎用谷歌翻译
+> 虽然数量不多，但谷歌翻译已经属于“人人皆可访问”的谷歌产品之一，
+> 但我们期望你的翻译是一个创作过程，自行分析词句的构成，写出英文大略意思和表示，然后你借助任意翻译工具做验证，再对翻译文稿中的专有名词和术语做搜索和研究，最后再将自己对这句话的理解、输出、提交。
+> #### 文明、客观，使用书面用语
+> 我们翻译的内容是开放给所有人的，读者当中可能有开发者、有设计师，有刚入门的萌新，也有驰骋江湖的前辈。因此，坚持一个公认的标准非常有必要，我们希望每一位译者可以以一份公共出版物的心态来对待交付的文档翻译结果，语言力求得体、准确、客观、简洁和生动。
+
+#### 排版要求
+
+**文字排版**
+
+我们推崇这份常见的 [中文文案排版指南](https://github.com/cfug/flutter.cn/wiki/Chinese-Typography-Guide)，其中提到了一些增强网站气质的排版指南，比如中英文之间需要加入空格，标点符号的用法，正确的专有名词引用，等，我们 fork 的版本增加了「全角 / 半角括号」部分的统一认知。
+
+**Markdown 翻译排版**
+
+非常感谢**雪狼**对本翻译项目的支持，我们为网站加入了中英文对照的功能，即点击文档的中文则显示英文原始文档，以方便读者进行英文内容核实和提出翻译建议等。原理其实是一个逐行的 markdown 文本扫描脚本，当脚本检测到英文的时候，会按照一定格式检测下一行看其是否有中文翻译，如果有，则加入，如果没有则跳过，详见：[文档格式要求](https://github.com/cfug/flutter.cn/wiki/Translation-Spec)
+
+我们的重点是翻译创作的结果，格式上的问题请不要吝惜你的提问，我们非常乐意回答。
+
+### 翻译提交（commit 和 Pull Request）
+
+在确认自己翻译的内容正确并自查完成后，按照 git commit 规范进行提交，提交需要注意以下事项：
   * 请确保细粒度的提交，尽可能做到一个 commit 只作用于一个文档
-  * 确保 commit message 清晰明了，推荐使用如下模板
-
-```
-[tag] title
-body
-```
-
-> `tag` 指操作类型，新文件的翻译为 `Create`， 更新已有翻译为 `Update` 。`Title` 固定为操作的文件名。`body` 为本次更新说明。下面为一个 commit message 示例。
-
-```
-[Create] ABC.md
-* 添加 ABC 的翻译
-```
-
-```
-[Update] ABC.md
-* 更正中英文排版
-```
-
-### 翻译提交（发 Pull Request）
+  * 确保 commit message 清晰明了
 
 将相关 commit 提交至自己 Fork 的 Git 仓库后，发起 Pull Request。PR 过程中注意以下事项：
 
@@ -62,12 +61,7 @@ body
 
 如：[PR message 内容示例](https://github.com/cfug/flutter.cn/pull/4)
 
-## 我是校对者
+## 校对
 
-### 校对任务认领
-1. 直接在 Issue 区通过过滤标签[1. 等待校对](https://github.com/cfug/flutter.cn/issues?q=is%3Aopen+is%3Aissue+label%3A%221.+Waiting+for+Review%22)认领校对工作；
-1. 打开希望校对的 Issue 链接，确认上方无认领校对的评论之后，在下方评论：我认领本文档校对，即可到 PR 区开始校对工作，详见下方校对部分的翻译提示。
-1. Maintainers 会及时修改 Issue 的 Label，因为时间问题，请再次确保本 Issue 上方无其他志愿者认领的评论之后再开始工作。
+所有无法达到 reviewer 期望值的稿件会被提出要求校对，无人校对的稿件将会被退稿重新翻译，连续三次被退稿的译者将不得再参与本次翻译任务，谢谢你的付出，但是请谅解和尊重大家的时间。
 
-### 进行校对
-在 PR 里对译者提交的内容进行校对，以评论的方式提出即可。
