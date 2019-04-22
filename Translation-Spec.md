@@ -1,8 +1,12 @@
 # 文档翻译格式（中英文位置等）
 
-## 参见样本
+## 参见样本和注释
 
-[src/docs/resources/faq.md](https://github.com/cfug/flutter.cn/blob/cn/src/docs/resources/faq.md)
+https://gist.github.com/chenglu/87c3743b37ccb193df57544c4a082f20
+
+## 图示（常见翻译格式）
+
+![](https://user-images.githubusercontent.com/2258420/56489441-46051400-6514-11e9-9c7f-dfb68c63093d.png)
 
 ## 翻译语法
 
