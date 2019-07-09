@@ -1,0 +1,51 @@
+# 与官网保持同步 (Maintainers)
+
+## 前提
+fork 本仓库，并 git clone 自己 fork 过的项目。
+
+## 获得代码
+
+```
+# 进入项目文件夹
+cd flutter.cn
+# 添加远程同步仓库
+git remote add cfug git@github.com:cfug/flutter.cn.git
+git remote add flutter git@github.com:flutter/website.git
+# fetch
+git fetch cfug
+git fetch flutter
+# 拉取 CFUG 仓库，一般不会有冲突，同步之后直接 push
+git pull cfug master
+git push
+# 拉取官方文档仓库，这个时候可能会出现一些冲突和更新等
+git pull flutter master 
+```
+如果与官方文档有更新冲突，则可能类似如下输出：
+<img width="702" alt="WX20190709-124531@2x" src="https://user-images.githubusercontent.com/2258420/60860073-7a50bc80-a247-11e9-8f2a-a53b6c0f8525.png">
+
+## 文档处理
+这里是目前 maintainers 总结的相对推荐的做法，未来也会有更方便简洁的方法。
+
+### 处理更新的文档（git conflict: both modified)
+为了保持文档的更新，我们需要合并文档中的更新。
+
+#### 查看冲突文件列表
+建议可以使用 ```git status``` 命令来查看 conflict 的内容，打开相关的文件进行冲突处理：
+
+![image](https://user-images.githubusercontent.com/2258420/60860442-1cbd6f80-a249-11e9-9e82-eac3ec292138.png)
+
+#### 处理冲突内容
+冲突类型 1）原始文档格式修改：
+
+![image](https://user-images.githubusercontent.com/2258420/60860597-dcaabc80-a249-11e9-968c-90f67a16cb4c.png)
+
+
+### 处理新增的文档 (git: new file)
+新增的文档，我们可能需要安排更多志愿者帮忙翻译，因此这里需要发布新任务（发一个新的 Issue，增补协作文档等），同时要完成标题的翻译。
+
+#### 发布新任务
+打开 Issues 区，仿照之前通过 Issue 发布的任务，需要预计完成时间等，最后通过 Issue 发布新任务。
+
+#### 增补协作文档
+[协作文档](https://go.flutter.cn/gdocs) 里，展开 H、I、J 列，增补 D - K 列的内容。
+
