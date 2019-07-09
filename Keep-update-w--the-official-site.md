@@ -39,6 +39,9 @@ git pull flutter master
 
 ![image](https://user-images.githubusercontent.com/2258420/60860597-dcaabc80-a249-11e9-968c-90f67a16cb4c.png)
 
+冲突类型 2）原始文档有更新：
+
+![image](https://user-images.githubusercontent.com/2258420/60863332-f4d30980-a252-11e9-93a2-49e74cedf87e.png)
 
 ### 处理新增的文档 (git: new file)
 新增的文档，我们可能需要安排更多志愿者帮忙翻译，因此这里需要发布新任务（发一个新的 Issue，增补协作文档等），同时要完成标题的翻译。
