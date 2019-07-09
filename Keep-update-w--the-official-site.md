@@ -39,19 +39,26 @@ git pull flutter master
 
 ![image](https://user-images.githubusercontent.com/2258420/60860597-dcaabc80-a249-11e9-968c-90f67a16cb4c.png)
 
+***
+
 冲突类型 2）原始文档有更新：
 
 ![image](https://user-images.githubusercontent.com/2258420/60863332-f4d30980-a252-11e9-93a2-49e74cedf87e.png)
+
+***
 
 冲突类型 3）因为文档新增而造成的元数据更新：
 
 ![image](https://user-images.githubusercontent.com/2258420/60863428-4aa7b180-a253-11e9-99c4-d7c2ee62d345.png)
 
+***
+
 其他类型 / 举例：
 
-![image](https://user-images.githubusercontent.com/2258420/60863692-154f9380-a254-11e9-8c4a-275e2aeadb17.png)
+![image](https://user-images.githubusercontent.com/2258420/60866331-a45faa00-a25a-11e9-80bc-ac55e9b3b146.png)
 
-这里可以看到的原文结构发生了变化，
+如果一篇文档更新的地方较多，可以到 flutter/website 复制最新的文档，用译者翻译的中文进行逐行填充。
+（左边是上游最新文档，中间是编辑器，右边是译者翻译的内容）
 
 ### 处理新增的文档 (git: new file)
 新增的文档，我们可能需要安排更多志愿者帮忙翻译，因此这里需要发布新任务（发一个新的 Issue，增补协作文档等），同时要完成标题的翻译。
