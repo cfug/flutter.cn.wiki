@@ -1,10 +1,10 @@
-### Flutter 社区协作
+### Flutter 社区协作 (Community Collaborations)
 
-#### 社区翻译项目
+#### 社区翻译项目 (Docs localization)
 
-- [翻译质量要求](Translation-Guide)
-- [翻译格式要求](Translation-Spec)
-- [与英文文档同步](Keep-updated-with-the-official-site)
+- [翻译质量要求 (Translation guide)](Translation-Guide)
+- [翻译格式要求 (Format spec)](Translation-Spec)
+- [与英文文档同步 (Sync En docs)](Keep-updated-with-the-official-site)
 
 #### 总结报告
 
