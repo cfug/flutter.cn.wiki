@@ -69,3 +69,7 @@ git pull flutter master
 #### 增补协作文档
 [协作文档](https://go.flutter.cn/gdocs) 里，展开 H、I、J 列，增补 D - K 列的内容。
 
+## Git 处理
+
+### 与上游 submodule 同步
+TODO
