@@ -72,4 +72,14 @@ git pull flutter master
 ## Git 处理
 
 ### 与上游 submodule 同步
-TODO
+```
+# 进入项目文件夹
+cd flutter.cn
+# 同步最新 submodule 至本地仓库
+git submodule foreach "(git checkout master; git pull)&"
+# 提交本次 sync
+git commit
+# 推送到 Github
+git push
+```
+然后向本 repo 发起 pull request。
