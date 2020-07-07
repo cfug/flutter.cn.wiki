@@ -56,7 +56,7 @@ https://shimo.im/sheets/KaUjqukvcZciKQ4A/N4Aax
 
 > 翻译完成 文件名.md
 > 
-> 完成 Issue #Issue编号
+> fixes #Issue编号
 
 如：[PR message 内容示例](https://github.com/cfug/flutter.cn/pull/4)
 
