@@ -9,8 +9,8 @@ fork 本仓库，并 git clone 自己 fork 过的项目。
 # 进入项目文件夹
 cd flutter.cn
 # 添加远程同步仓库
-git remote add cfug git@github.com:cfug/flutter.cn.git
-git remote add flutter git@github.com:flutter/website.git
+git remote add cfug https://github.com/cfug/flutter.cn.git
+git remote add flutter https://github.com/flutter/website.git
 # fetch
 git fetch cfug
 git fetch flutter
