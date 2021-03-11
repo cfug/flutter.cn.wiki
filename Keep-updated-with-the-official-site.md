@@ -83,3 +83,39 @@ git commit
 git push
 ```
 然后向本 repo 发起 pull request。
+
+### submodule 更新
+
+出现这样的问题的时候
+```
+git add .
+error: 'examples/codelabs' does not have a commit checked out
+fatal: updating files failed
+```
+
+查看 submodule 的仓库
+
+```
+cat .gitmodules 
+[submodule "site-shared"]
+        path = site-shared
+        url = https://github.com/dart-lang/site-shared.git
+        branch = master
+[submodule "flutter"]
+        path = flutter
+        url = https://github.com/flutter/flutter.git
+        branch = stable
+[submodule "examples/codelabs"]
+        path = examples/codelabs
+        url = https://github.com/flutter/codelabs.git
+        branch = master
+```
+
+然后
+
+```
+git clone https://github.com/dart-lang/site-shared.git site-shared
+git clone https://github.com/flutter/flutter.git flutter
+git clone https://github.com/flutter/codelabs.git examples/codelabs
+```
+然后执行 `git add .` 操作即可。
