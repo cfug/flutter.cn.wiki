@@ -29,7 +29,7 @@ git push
 如果只是同步某个 PR 的内容到现在到仓库，等待下一步工作的话，操作如下：
 
 ```bash
-git remote add wip git@github.com:flutter/website.git
+git remote add wip https://github.com/flutter/website.git
 git fetch wip refs/pull/PR编号/head
 git pull wip refs/pull/PR编号/head
 ```
