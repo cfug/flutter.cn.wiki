@@ -21,6 +21,7 @@ git push
 git pull flutter master 
 ```
 如果与官方文档有更新冲突，则可能类似如下输出：
+
 <img width="702" alt="WX20190709-124531@2x" src="https://user-images.githubusercontent.com/2258420/60860073-7a50bc80-a247-11e9-8f2a-a53b6c0f8525.png">
 
 ## 文档处理
@@ -61,13 +62,14 @@ git pull flutter master
 （左边是上游最新文档，中间是编辑器，右边是译者翻译的内容）
 
 ### 处理新增的文档 (git: new file)
-等待本次文档同步结束（merged）之后，需要对新增的文档进行处理，这里需要发布新任务（发一个新的 Issue，增补协作文档等），同时要完成标题的翻译。
+等待本次文档同步结束（merged）之后，需要对新增的文档进行处理，
+需要发布新任务（发一个新的 Issue，增补协作文档等），同时要完成标题的翻译。
 
 #### 发布新任务
 打开 Issues 区，仿照之前通过 Issue 发布的任务，需要预计完成时间等，最后通过 Issue 发布新任务。
 
-#### 增补协作文档
-[协作文档](https://go.flutter.cn/gdocs) 里，展开 H、I、J 列，增补 D - K 列的内容。
+~~#### 增补协作文档~~
+~~[协作文档](https://go.flutter.cn/gdocs) 里，展开 H、I、J 列，增补 D - K 列的内容。~~
 
 ## Git 处理
 
