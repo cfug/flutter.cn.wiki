@@ -1,6 +1,6 @@
 # 项目进展
 
-这是一份由社区发起和主导，由官方支持的一个开发文档翻译计划。目前 Beta 版文档已经发布在 [fluter.cn/docs](fluter.cn/docs) 上，正式版预计 9 月份初与大家见面，目前的文档进入持续维护状态，欢迎大家随时在 Issues 上提出问题，在 PR 里提出修改建议等。
+这是一份由社区发起和主导，由官方支持的一个开发文档翻译计划。目前的文档进入持续维护状态，欢迎大家随时在 Issues 上提出问题，在 PR 里提出修改建议等。
 
 Beta 阶段注意事项：
 - 有权限的 maintainers 请尽量不要直接修改主 repo 内容
@@ -15,4 +15,4 @@ Beta 阶段注意事项：
 
 校对者仅限邀请参与，优先选择五年以上知名公司从业者、已经有 Flutter 应用上线的资深工程工程师或 Google 工程师。注，校对者也可认领翻译任务。
 
-请从这份详细的 [翻译协作流程指南文档](https://github.com/cfug/flutter.cn/wiki/Translation-Workflow-with-GitHub) 开始。
+请从这份详细的 [翻译协作流程指南文档](https://github.com/cfug/flutter.cn/wiki/%E6%96%87%E6%A1%A3%E7%BF%BB%E8%AF%91%E6%B5%81%E7%A8%8B-(Translation-Workflow-with-GitHub)) 开始。
