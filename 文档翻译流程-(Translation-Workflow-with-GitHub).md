@@ -50,9 +50,9 @@
 
 将相关 commit 提交至自己 Fork 的 Git 仓库后，发起 Pull Request。PR 过程中注意以下事项：
 
-1. 一次 PR 只能包含一个文件
+1. 一次 PR 尽量只包含一个文件
 2. PR 标题格式：
-> `[翻译完成] 路径/文件名.md（请复制完整路径名，如 flutter.cn/src/docs/***.md）`，
+> `[翻译完成] 路径/文件名.md（请复制路径名，如 src/docs/***.md）`，
 如：[PR 标题示例](https://github.com/cfug/flutter.cn/pull/4)
 3. PR Message 内容格式： 
 
@@ -68,3 +68,11 @@
 无人校对的稿件将会被退稿重新翻译，连续三次被退稿的译者将不得再参与本次翻译任务。
 谢谢你的付出，但是请谅解和尊重大家的时间。
 
+## 合并 (Maintainers)
+
+文档必须要有 Approval 才能进行合并，请在通过前尽可能地仔细检查，并确认所有的 suggestion 都已一一对应。
+
+在合并文档时，请使用 **"Squash and merge"** 将所有请求合并为一个。
+标题依照 PR 标题格式，内容清空或只留下有关的协作者信息。
+
+参考 https://github.com/cfug/flutter.cn/commit/54d3e0192408c660b19f1eb2f0ad7103109b7974
