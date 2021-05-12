@@ -1,7 +1,11 @@
 # 与官网保持同步 (Maintainers)
 
-## 前提
-fork 本仓库，并 git clone 自己 fork 过的项目。
+## 准备工作
+
+* fork 本仓库。
+* 如果已经 fork 过，请先在 https://github.com/{{你的用户名}}/flutter.cn 点击「Fetch upstream」同步上游仓库。
+![image](https://user-images.githubusercontent.com/15884415/117929121-ff6af800-b32e-11eb-8af8-eb799409a79e.png)
+* `git clone` 自己的 fork。
 
 ## 获得代码
 
@@ -18,8 +22,13 @@ git fetch flutter
 git pull cfug master
 git push
 # 拉取官方文档仓库，这个时候可能会出现一些冲突和更新等
-git pull flutter master 
+git pull flutter master
+# 如果首次拉取仓库且本地没有初始化 submodule，先初始化
+git submodule update --init --recursive
+# 否则，同步最新 submodule 至本地仓库
+git submodule foreach "(git checkout master; git pull)&"
 ```
+
 如果与官方文档有更新冲突，则可能类似如下输出：
 
 <img width="702" alt="WX20190709-124531@2x" src="https://user-images.githubusercontent.com/2258420/60860073-7a50bc80-a247-11e9-8f2a-a53b6c0f8525.png">
@@ -66,7 +75,7 @@ git pull flutter master
 需要发布新任务（发一个新的 Issue，增补协作文档等），同时要完成标题的翻译。
 
 #### 发布新任务
-打开 Issues 区，仿照之前通过 Issue 发布的任务，需要预计完成时间等，最后通过 Issue 发布新任务。
+打开 [Issues 区](https://github.com/cfug/flutter.cn/issues)，仿照之前通过 Issue 发布的任务，需要预计完成时间等，最后通过 Issue 发布新任务。
 
 ~~#### 增补协作文档~~
 ~~[协作文档](https://go.flutter.cn/gdocs) 里，展开 H、I、J 列，增补 D - K 列的内容。~~
@@ -75,11 +84,7 @@ git pull flutter master
 
 ### 与上游 submodule 同步
 ```
-# 进入项目文件夹
-cd flutter.cn
-# 如果首次拉取仓库且本地没有初始化 submodule
-git submodule update --init --recursive
-# 否则，同步最新 submodule 至本地仓库
+# 同步最新 submodule 至本地仓库
 git submodule foreach "(git checkout master; git pull)&"
 # 提交本次 sync
 git commit
@@ -88,7 +93,7 @@ git push
 ```
 然后向本 repo 发起 pull request。
 
-### submodule 更新
+### submodule 问题处理
 
 出现这样的问题的时候
 ```
@@ -122,4 +127,5 @@ git clone https://github.com/dart-lang/site-shared.git site-shared
 git clone https://github.com/flutter/flutter.git flutter
 git clone https://github.com/flutter/codelabs.git examples/codelabs
 ```
-然后执行 `git add .` 操作即可。
+
+执行 `git add .` 即可。
