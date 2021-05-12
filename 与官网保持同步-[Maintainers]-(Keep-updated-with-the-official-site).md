@@ -77,7 +77,9 @@ git pull flutter master
 ```
 # 进入项目文件夹
 cd flutter.cn
-# 同步最新 submodule 至本地仓库
+# 如果首次拉取仓库且本地没有初始化 submodule
+git submodule update --init --recursive
+# 否则，同步最新 submodule 至本地仓库
 git submodule foreach "(git checkout master; git pull)&"
 # 提交本次 sync
 git commit
