@@ -3,7 +3,7 @@
 ## 准备工作
 
 * fork 本仓库。
-* 如果已经 fork 过，请先在 https://github.com/{{你的用户名}}/flutter.cn 点击「Fetch upstream」同步上游仓库。
+* 如果已经 fork 过，请先在 https://github.com/{{你的用户名}}/flutter.cn 点击「Fetch upstream」同步上游仓库。直到提示 `This branch is even with cfug:master.` 为止。
 ![image](https://user-images.githubusercontent.com/15884415/117929121-ff6af800-b32e-11eb-8af8-eb799409a79e.png)
 * `git clone` 自己的 fork。
 
