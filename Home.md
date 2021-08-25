@@ -14,15 +14,7 @@ Flutter/Dart 开发者们，欢迎你！
 我们的目标是促进更多来自中国的开发者们，
 对 Flutter 和 Dart 的贡献，使开源项目变得更好。
 
-本翻译项目计划已与 2019 年 9 月 10 日正式启动。
-
-## 感谢
-
-特别感谢来自北京的开发者 [@amisare](https://github.com/amisare)
-维护和更新 Dart 中文文档数年之久，也是这样的
-[偶然的一个机会](https://github.com/cfug/dart.cn/issues/3)
-使得本项目提前启动和推进。
-我们在感谢所有即将参与我们的志愿者的时间之前，特别感谢一下 @amisare！
+本翻译项目计划于 2019 年 9 月 10 日正式启动。
 
 ## 项目进展
 
@@ -47,6 +39,17 @@ Flutter/Dart 开发者们，欢迎你！
 希望你是那个可以与开源一路同行的人，也希望在这个翻译项目里，你可以收获很多。
 
 请从这份详细的 [翻译协作流程指南文档](https://github.com/cfug/flutter.cn/wiki/%E6%96%87%E6%A1%A3%E7%BF%BB%E8%AF%91%E6%B5%81%E7%A8%8B-(Translation-Workflow-with-GitHub)) 开始。
+
+## 感谢
+
+特别感谢来自北京的开发者 [@amisare](https://github.com/amisare)
+维护和更新 Dart 中文文档数年之久，也是这样的
+[偶然的一个机会](https://github.com/cfug/dart.cn/issues/3)
+使得 Dart 本地化项目得以提前启动和推进。
+
+也感谢在本项目成立之前就维护了 Flutter 中文文档的
+Qinglian Zhang (flutter-dev.cn) 和 Wen Du (flutterchina.club)，
+感谢一直 [帮助和支持中国 Flutter 社区建设的大家](https://flutter.cn/about/docs-cn)！
 
 ***
 CFUG 社区本地化小组。2021.08.25
