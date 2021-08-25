@@ -26,7 +26,7 @@ git pull flutter master
 # 如果首次拉取仓库且本地没有初始化 submodule，先初始化
 git submodule update --init --recursive
 # 否则，同步最新 submodule 至本地仓库
-git submodule foreach "(git checkout master; git pull)&"
+git submodule foreach "(git checkout master; git pull)"
 ```
 
 如果与官方文档有更新冲突，则可能类似如下输出：
