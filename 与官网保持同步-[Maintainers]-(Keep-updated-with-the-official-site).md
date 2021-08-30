@@ -22,7 +22,7 @@ git fetch flutter
 git pull cfug master
 git push
 # 拉取官方文档仓库，这个时候可能会出现一些冲突和更新等
-git pull flutter master
+git pull flutter main
 # 如果首次拉取仓库且本地没有初始化 submodule，先初始化
 git submodule update --init --recursive
 # 否则，同步最新 submodule 至本地仓库
