@@ -124,7 +124,7 @@ cat .gitmodules
 
 ```
 git clone https://github.com/dart-lang/site-shared.git site-shared
-git clone https://github.com/flutter/flutter.git flutter
+git clone -b stable https://github.com/flutter/flutter.git flutter
 git clone https://github.com/flutter/codelabs.git examples/codelabs
 ```
 
