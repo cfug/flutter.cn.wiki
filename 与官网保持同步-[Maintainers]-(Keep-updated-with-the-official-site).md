@@ -3,9 +3,12 @@
 ## 准备工作
 
 * Fork 本仓库。
-* 如果已经 Fork 过，请先在 https://github.com/{{你的用户名}}/flutter.cn 点击「Fetch upstream」同步上游仓库。直到提示 `This branch is even with cfug:master.` 为止。
-![image](https://user-images.githubusercontent.com/15884415/117929121-ff6af800-b32e-11eb-8af8-eb799409a79e.png)
+* 如果已经 Fork 过，请先在 https://github.com/{{你的用户名}}/flutter.cn 点击「Fetch upstream」-> 「Fetch and merge」同步上游仓库。直到提示 `This branch is even with cfug:master.` 为止（见下图）。
 * `git clone` 自己的 Fork。
+
+| Before | After |
+| ------ | ----- |
+| ![Sync with upstream](https://user-images.githubusercontent.com/15884415/132452397-9cbdda8b-117b-4b3e-803a-3cb869a37072.png) | ![Synced](https://user-images.githubusercontent.com/15884415/132452751-f909bc61-148e-4001-8e37-ffacb27f61e6.png) |
 
 ## 获得代码
 
