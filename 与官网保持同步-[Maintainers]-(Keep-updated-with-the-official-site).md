@@ -2,10 +2,10 @@
 
 ## 准备工作
 
-* fork 本仓库。
-* 如果已经 fork 过，请先在 https://github.com/{{你的用户名}}/flutter.cn 点击「Fetch upstream」同步上游仓库。直到提示 `This branch is even with cfug:master.` 为止。
+* Fork 本仓库。
+* 如果已经 Fork 过，请先在 https://github.com/{{你的用户名}}/flutter.cn 点击「Fetch upstream」同步上游仓库。直到提示 `This branch is even with cfug:master.` 为止。
 ![image](https://user-images.githubusercontent.com/15884415/117929121-ff6af800-b32e-11eb-8af8-eb799409a79e.png)
-* `git clone` 自己的 fork。
+* `git clone` 自己的 Fork。
 
 ## 获得代码
 
@@ -23,10 +23,10 @@ git pull cfug master
 git push
 # 拉取官方文档仓库，这个时候可能会出现一些冲突和更新等
 git pull flutter main
-# 如果首次拉取仓库且本地没有初始化 submodule，先初始化
+# 初始化 submodule
 git submodule update --init --recursive
-# 否则，同步最新 submodule 至本地仓库
-git submodule foreach "(git checkout master; git pull)"
+# 同步最新 submodule 至本地仓库
+git submodule update --remote
 ```
 
 如果与官方文档有更新冲突，则可能类似如下输出：
