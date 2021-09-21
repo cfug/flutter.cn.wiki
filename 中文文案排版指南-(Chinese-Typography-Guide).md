@@ -229,9 +229,9 @@ CSS Text Module Level 4 的 [`text-spacing`](https://www.w3.org/TR/css-text-4/#t
 
 > 我们需要一位熟悉 Js、h5，至少理解一种框架（如 backbone、angular、RJS 等）的 FED。
 
-## 争议
+## 普遍适用的规则
 
-以下用法略带有个人色彩，即：无论是否遵循下述规则，从语法的角度来讲都是**正确**的。
+以下用法为 CFUG 广泛采用的用法，仅作为通识，而不作为唯一正确的方式。
 
 ### 链接之间增加空格
 
