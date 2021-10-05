@@ -124,6 +124,60 @@ english
 ```
 中间换行也可以。但尽量不要用这种方式，而是优先使用整段翻译的方式。
 
+### `ol|li`
+
+一般原文会以下面这种形式出现：
+
+```
+<ol markdown="1">
+<li markdown="1">
+
+english...
+
+</li>
+</ol>
+```
+
+直接在标签体内，换行将英文放在原文下方：
+
+```
+<ol markdown="1">
+<li markdown="1">
+
+english...
+
+中文...
+
+</li>
+</ol>
+```
+
+### `dl|dt|dd`
+
+一般原文会以下面这种形式出现：（当文本中含 md 格式时，标签会含有 `markdown="1"` 标识）
+
+```
+<dl markdown="1">
+<dt markdown="1">english</dt>
+<dd markdown="1">english</dd>
+```
+
+此时，需要将原文使用 p 标签包裹，并且下方的中文依然使用 p 标签包裹（如果文本中包含 md 格式的标签，需要在 p 标签中标识 `markdown="1"`），如：
+
+```
+<dl markdown="1">
+<dt markdown="1">
+<p markdown="1">english</p>
+<p markdown="1">中文</p>
+</dt>
+<dd markdown="1">
+<p markdown="1">english</p>
+<p markdown="1">中文</p>
+</dd>
+```
+
+这里的被 p 标签包裹的英文和中文可换行也可不换行，为了方便阅读，建议原文和译文分属不同行。
+
 ### 特别注意
 
 文档中的「您」请使用「你」，以表示与开发者平等沟通的意味。
