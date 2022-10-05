@@ -18,14 +18,13 @@ cd flutter.cn
 # 添加远程同步仓库
 git remote add cfug https://github.com/cfug/flutter.cn.git
 git remote add flutter https://github.com/flutter/website.git
-# fetch
-git fetch cfug
-git fetch flutter
 # 拉取 CFUG 仓库，一般不会有冲突，同步之后直接 push
 git pull cfug master
 git push
 # 拉取官方文档仓库，这个时候可能会出现一些冲突和更新等
-git pull flutter main
+git pull flutter main 
+# 如果需要设定 pull 的模式，请输入下面的命令做设定
+# git config pull.rebase false
 # 初始化 submodule （每次更新都需要执行）
 git submodule update --init --recursive
 # 同步最新 submodule 至本地仓库
