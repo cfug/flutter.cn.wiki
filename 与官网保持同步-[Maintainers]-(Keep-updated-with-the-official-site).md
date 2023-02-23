@@ -86,8 +86,12 @@ git submodule update --remote
 
 ### 与上游 submodule 同步
 ```
-# 同步最新 submodule 至本地仓库
+# 同步最新 submodule 至本地仓库，命令需要手动 Ctrl+C 结束
 git submodule foreach "(git checkout master; git pull)&"
+# 添加所有的 submodule 更改
+git add examples/codelabs
+git add flutter
+git add site-shared
 # 提交本次 sync
 git commit
 # 推送到 Github
@@ -131,3 +135,7 @@ git clone https://github.com/flutter/codelabs.git examples/codelabs
 ```
 
 执行 `git add .` 即可。
+
+## 后续工作
+
+完成代码同步后，新建 PR 并 ref 到 https://github.com/cfug/flutter.cn/issues/374。
