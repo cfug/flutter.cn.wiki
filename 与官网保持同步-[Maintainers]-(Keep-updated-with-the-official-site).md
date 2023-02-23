@@ -89,7 +89,7 @@ git submodule update --remote
 ### 与上游 submodule 同步
 ```
 # 同步最新 submodule 至本地仓库，命令需要手动 Ctrl+C 结束
-git submodule foreach "(git checkout master; git pull)&"
+git submodule foreach "(git pull)&"
 # 添加所有的 submodule 更改
 git add examples/codelabs
 git add flutter
@@ -113,27 +113,25 @@ fatal: updating files failed
 查看 submodule 的仓库
 
 ```
-cat .gitmodules 
 [submodule "site-shared"]
-        path = site-shared
-        url = https://github.com/dart-lang/site-shared.git
-        branch = master
+    path = site-shared
+    url = https://github.com/dart-lang/site-shared
+    branch = main
 [submodule "flutter"]
-        path = flutter
-        url = https://github.com/flutter/flutter.git
-        branch = stable
+    path = flutter
+    url = https://github.com/flutter/flutter
+    branch = stable
 [submodule "examples/codelabs"]
-        path = examples/codelabs
-        url = https://github.com/flutter/codelabs.git
-        branch = master
+    path = examples/codelabs
+    url = https://github.com/flutter/codelabs
 ```
 
 然后
 
 ```
-git clone https://github.com/dart-lang/site-shared.git site-shared
-git clone -b stable https://github.com/flutter/flutter.git flutter
-git clone https://github.com/flutter/codelabs.git examples/codelabs
+git clone https://github.com/dart-lang/site-shared site-shared
+git clone -b stable https://github.com/flutter/flutter flutter
+git clone https://github.com/flutter/codelabs examples/codelabs
 ```
 
 执行 `git add .` 即可。
