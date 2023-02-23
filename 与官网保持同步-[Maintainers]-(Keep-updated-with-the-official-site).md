@@ -138,4 +138,4 @@ git clone https://github.com/flutter/codelabs.git examples/codelabs
 
 ## 后续工作
 
-完成代码同步后，新建 PR 并 ref 到 https://github.com/cfug/flutter.cn/issues/374。
+完成代码同步后，新建 PR 并 ref 到 https://github.com/cfug/flutter.cn/issues/374 即可。
