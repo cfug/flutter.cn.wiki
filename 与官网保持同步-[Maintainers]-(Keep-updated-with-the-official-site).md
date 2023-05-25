@@ -136,6 +136,19 @@ git clone https://github.com/flutter/codelabs examples/codelabs
 
 执行 `git add .` 即可。
 
+## CI 测试报错
+
+`=> ERROR: some code excerpts were not refreshed!`
+
+在根目录下执行:
+
+```
+make setup # 配置环境
+./tool/refresh-code-excerpts.sh # 执行代码刷新
+```
+
+这个 CI 主要是保证每一份 .md 文档里的示例代码都与官方源保持一致。
+
 ## 后续工作
 
 完成代码同步后，新建 PR 并 ref 到 https://github.com/cfug/flutter.cn/issues/374 即可。
