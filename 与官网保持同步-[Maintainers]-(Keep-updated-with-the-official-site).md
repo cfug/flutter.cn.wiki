@@ -144,6 +144,8 @@ git clone https://github.com/flutter/codelabs examples/codelabs
 
 ```
 make setup # 配置环境
+# export PATH=/workspaces/flutter.cn/flutter/bin/:$PATH
+# 这里你还可能需要为当前 terminal 配置 PATH 环境变量，确保代码中的 Dart 命令可以正常执行
 ./tool/refresh-code-excerpts.sh # 执行代码刷新
 ```
 
