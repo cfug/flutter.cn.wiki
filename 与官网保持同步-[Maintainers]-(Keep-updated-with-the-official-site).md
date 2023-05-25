@@ -151,6 +151,9 @@ make setup # 配置环境
 
 这个 CI 主要是保证每一份 .md 文档里的示例代码都与官方源保持一致。
 
+<img width="1350" alt="image" src="https://github.com/cfug/flutter.cn/assets/2258420/2c79f412-5547-4771-b00a-09173cd40790">
+
+
 ## 后续工作
 
 完成代码同步后，新建 PR 并 ref 到 https://github.com/cfug/flutter.cn/issues/374 即可。
