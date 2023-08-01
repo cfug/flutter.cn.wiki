@@ -15,6 +15,8 @@
 ## 获得代码
 
 ```
+# 拉取仓库
+git clone https://github.com/你的用户名/flutter.cn --recursive
 # 进入项目文件夹
 cd flutter.cn
 # 添加远程同步仓库
