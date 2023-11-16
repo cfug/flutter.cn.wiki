@@ -5,7 +5,7 @@
 ## 准备工作
 
 * Fork 本仓库。
-* 如果已经 Fork 过，请先在 https://github.com/{{你的用户名}}/flutter.cn 点击「Fetch upstream」-> 「Fetch and merge」同步上游仓库。直到提示 `This branch is even with cfug:master.` 为止（见下图）。
+* 如果已经 Fork 过，请先在 https://github.com/{{你的用户名}}/flutter.cn 点击「Fetch upstream」-> 「Fetch and merge」同步上游仓库。直到提示 `This branch is even with cfug:main.` 为止（见下图）。
 * `git clone` 自己的 Fork。
 
 | Before | After |
@@ -19,16 +19,17 @@
 git clone https://github.com/你的用户名/flutter.cn --recursive
 # 进入项目文件夹
 cd flutter.cn
+# 切换到其他分支，切勿在主分支操作
+git switch -c sync/20231116
 # 添加远程同步仓库
 git remote add cfug https://github.com/cfug/flutter.cn.git
 git remote add flutter https://github.com/flutter/website.git
 # 拉取 CFUG 仓库，一般不会有冲突，同步之后直接 push
-git pull cfug master
+git pull cfug main
 git push
 # 拉取官方文档仓库，这个时候可能会出现一些冲突和更新等
 git pull flutter main 
-# 如果需要设定 pull 的模式，请输入下面的命令做设定
-# git config pull.rebase false
+
 # 初始化 submodule （每次更新都需要执行）
 git submodule update --init --recursive
 # 同步最新 submodule 至本地仓库
