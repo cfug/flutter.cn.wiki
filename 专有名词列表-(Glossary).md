@@ -2,7 +2,7 @@
 
 针对如下专有名词，在此次翻译中作原文输出，不译。
 
-Widget
-Package
+- Widget
+- Package
 
 .. 待更新
