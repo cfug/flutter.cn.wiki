@@ -3,7 +3,7 @@
 #### 文档翻译协作 (Documentation localizations corporation)
 
 - 贡献前须知
-  - [文档翻译流程 (Translation Workflow)](https://github.com/cfug/flutter.cn/wiki/%E6%96%87%E6%A1%A3%E7%BF%BB%E8%AF%91%E6%B5%81%E7%A8%8B---Translation-Workflow)
+  - [文档翻译流程 (Translation Workflow)](https://github.com/cfug/flutter.cn/wiki/%E6%96%87%E6%A1%A3%E7%BF%BB%E8%AF%91%E6%B5%81%E7%A8%8B-(Translation-Workflow))
   - [翻译总要求 (Translation guide)](https://github.com/cfug/flutter.cn/wiki/%E7%BF%BB%E8%AF%91%E6%80%BB%E8%A6%81%E6%B1%82-(Translation-Guide))
 - 翻译中查阅
   - [文档翻译格式 (Translation Spec)](https://github.com/cfug/flutter.cn/wiki/%E6%96%87%E6%A1%A3%E7%BF%BB%E8%AF%91%E6%A0%BC%E5%BC%8F-(Translation-Spec))
