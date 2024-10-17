@@ -1,8 +1,6 @@
 # Flutter 中文文档翻译流程
 
-~~任务总览文档：https://shimo.im/sheets/KaUjqukvcZciKQ4A/N4Aax~~
-
-已暂停使用。
+~~任务总览文档：https://shimo.im/sheets/KaUjqukvcZciKQ4A/N4Aax~~ （已暂停使用）
 
 ## 项目参与总流程
 1. Fork 本项目
@@ -12,7 +10,7 @@
 1. （可选）到 [PR 区](https://github.com/cfug/flutter.cn/pulls) 协助发表评论和建议
 
 ### 翻译任务认领
-1. 查阅 [Issue 区](https://github.com/cfug/flutter.cn/issues)，查看待翻译任务，可以通过任务时间和文档类型等 Label 过滤任务。
+1. 查阅 [Issue 区](https://github.com/cfug/flutter.cn/issues?q=is%3Aopen+is%3Aissue+label%3A%22Status%3A+%E5%BE%85%E7%BF%BB%E8%AF%91%22)，查看待翻译任务，可以通过任务时间和文档类型等 Label 过滤任务。
 1. 确定自己的时间和内容预期之后，留言提出要认领这个任务，并给出预计完成时间。
 1. Maintainers 一般会在 24 小时之内回复，得到回复确认之后，任务认领成功。
 
@@ -52,15 +50,15 @@
 
 1. 一次 PR 尽量只包含一个文件
 2. PR 标题格式：
-> `[翻译完成] 路径/文件名.md（请复制路径名，如 src/docs/***.md）`，
-如：[PR 标题示例](https://github.com/cfug/flutter.cn/pull/4)
+> `[完成翻译] 路径/文件名.md（请复制路径名，如 src/docs/***.md）`，
+如：[PR 标题示例](https://github.com/cfug/flutter.cn/pull/1107)
 3. PR Message 内容格式： 
 
-> [翻译完成] 文件名.md
+> [完成翻译] 路径/文件名.md
 > 
-> Resolves #Issue编号
+> Resolve #Issue编号
 
-如：[PR message 内容示例](https://github.com/cfug/flutter.cn/pull/4)
+如：[PR message 内容示例](https://github.com/cfug/flutter.cn/pull/1107)
 
 ## 校对
 
