@@ -4,13 +4,13 @@
 
 ## 项目参与总流程
 1. Fork 本项目
-1. 在 Issue 区认领翻译/校对
+1. 在 [Issue 区][] 认领翻译/校对
 1. 完成翻译/校对
 1. 发 Pull Request
-1. （可选）到 [PR 区](https://github.com/cfug/flutter.cn/pulls) 协助发表评论和建议
+1. （可选）到 [PR 区][] 协助发表评论和建议
 
 ### 翻译任务认领
-1. 查阅 [Issue 区](https://github.com/cfug/flutter.cn/issues?q=is%3Aopen+is%3Aissue+label%3A%22Status%3A+%E5%BE%85%E7%BF%BB%E8%AF%91%22)，查看待翻译任务，可以通过任务时间和文档类型等 Label 过滤任务。
+1. 查阅 [Issue 区][]，查看待翻译任务，可以通过任务时间和文档类型等 Label 过滤任务。
 1. 确定自己的时间和内容预期之后，留言提出要认领这个任务，并给出预计完成时间。
 1. Maintainers 一般会在 24 小时之内回复，得到回复确认之后，任务认领成功。
 
@@ -32,11 +32,11 @@
 
 **文字排版**
 
-我们推崇这份常见的 [中文文案排版指南 (Chinese Typography Guide)](https://github.com/cfug/flutter.cn/wiki/%E4%B8%AD%E6%96%87%E6%96%87%E6%A1%88%E6%8E%92%E7%89%88%E6%8C%87%E5%8D%97-(Chinese-Typography-Guide))，其中提到了一些增强网站气质的排版指南，比如中英文之间需要加入空格，标点符号的用法，正确的专有名词引用，等，我们 fork 的版本增加了「全角 / 半角括号」部分的统一认知。
+我们推崇这份常见的 [中文文案排版指南 (Chinese Typography Guide)][]，其中提到了一些增强网站气质的排版指南，比如中英文之间需要加入空格，标点符号的用法，正确的专有名词引用，等，我们 fork 的版本增加了「全角 / 半角括号」部分的统一认知。
 
 **Markdown 翻译排版**
 
-非常感谢**雪狼**对本翻译项目的支持，我们为网站加入了中英文对照的功能，即点击文档的中文则显示英文原始文档，以方便读者进行英文内容核实和提出翻译建议等。原理其实是一个逐行的 markdown 文本扫描脚本，当脚本检测到英文的时候，会按照一定格式检测下一行看其是否有中文翻译，如果有，则加入，如果没有则跳过，详见：[文档翻译格式 (Translation Spec)](https://github.com/cfug/flutter.cn/wiki/%E6%96%87%E6%A1%A3%E7%BF%BB%E8%AF%91%E6%A0%BC%E5%BC%8F-(Translation-Spec))。
+非常感谢**雪狼**对本翻译项目的支持，我们为网站加入了中英文对照的功能，即点击文档的中文则显示英文原始文档，以方便读者进行英文内容核实和提出翻译建议等。原理其实是一个逐行的 markdown 文本扫描脚本，当脚本检测到英文的时候，会按照一定格式检测下一行看其是否有中文翻译，如果有，则加入，如果没有则跳过，详见：[文档翻译格式 (Translation Spec)][]。
 
 我们的重点是翻译创作的结果，格式上的问题请不要吝惜你的提问，我们非常乐意回答。
 
@@ -74,3 +74,8 @@
 标题依照 PR 标题格式，内容清空或只留下有关的协作者信息。
 
 参考 https://github.com/cfug/flutter.cn/commit/54d3e0192408c660b19f1eb2f0ad7103109b7974
+
+[Issue 区]: https://github.com/cfug/flutter.cn/issues?q=is%3Aopen+is%3Aissue+label%3A%22Status%3A+%E5%BE%85%E7%BF%BB%E8%AF%91%22
+[PR 区]: https://github.com/cfug/flutter.cn/pulls
+[中文文案排版指南 (Chinese Typography Guide)]: https://github.com/cfug/flutter.cn/wiki/中文文案排版指南-(Chinese-Typography-Guide)
+[文档翻译格式 (Translation Spec)]: https://github.com/cfug/flutter.cn/wiki/文档翻译格式-(Translation-Spec)
