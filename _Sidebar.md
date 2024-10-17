@@ -1,6 +1,6 @@
-### Flutter 社区协作 (Community Collaborations)
+### 社区协作 (Community Collaborations)
 
-#### 文档翻译协作 (Documentation localizations corporation)
+#### docs.flutter.cn文档翻译协作 (Documentation localizations corporation)
 
 - 贡献前须知
   - [文档翻译流程 (Translation Workflow)](https://github.com/cfug/flutter.cn/wiki/%E6%96%87%E6%A1%A3%E7%BF%BB%E8%AF%91%E6%B5%81%E7%A8%8B-(Translation-Workflow))
