@@ -51,14 +51,14 @@
 1. 一次 PR 尽量只包含一个文件
 2. PR 标题格式：
 > `[完成翻译] 路径/文件名.md（请复制路径名，如 src/docs/***.md）`，
-如：[PR 标题示例](https://github.com/cfug/flutter.cn/pull/1107)
+如：[PR 标题示例][PR 示例]
 3. PR Message 内容格式： 
 
 > [完成翻译] 路径/文件名.md
 > 
 > Resolve #Issue编号
 
-如：[PR message 内容示例](https://github.com/cfug/flutter.cn/pull/1107)
+如：[PR message 内容示例][PR 示例]
 
 ## 校对
 
@@ -75,7 +75,9 @@
 
 参考 https://github.com/cfug/flutter.cn/commit/54d3e0192408c660b19f1eb2f0ad7103109b7974
 
+
 [Issue 区]: https://github.com/cfug/flutter.cn/issues?q=is%3Aopen+is%3Aissue+label%3A%22Status%3A+%E5%BE%85%E7%BF%BB%E8%AF%91%22
 [PR 区]: https://github.com/cfug/flutter.cn/pulls
 [中文文案排版指南 (Chinese Typography Guide)]: https://github.com/cfug/flutter.cn/wiki/中文文案排版指南-(Chinese-Typography-Guide)
 [文档翻译格式 (Translation Spec)]: https://github.com/cfug/flutter.cn/wiki/文档翻译格式-(Translation-Spec)
+[PR 示例]: https://github.com/cfug/flutter.cn/pull/1107
