@@ -15,7 +15,7 @@ Translator Bot 主仓库：https://github.com/cfug/translator_bot
 
 ## 如何使用
 
-通过在对应的 [翻译任务][] 中评论以下指定的命令来调用：
+通过在对应的 [翻译任务][] issue 中评论以下指定的命令来调用：
 
 ```bash
 # /translator-bot 仓库中文件的位置
