@@ -12,3 +12,4 @@
 
 #### 维护者 (Maintainers)
 - [与官网保持同步 [Maintainers] (Keep updated with the official site)](https://github.com/cfug/flutter.cn/wiki/%E4%B8%8E%E5%AE%98%E7%BD%91%E4%BF%9D%E6%8C%81%E5%90%8C%E6%AD%A5-%5BMaintainers%5D-(Keep-updated-with-the-official-site))
+- [AI 翻译机器人 [Maintainers]](https://github.com/cfug/flutter.cn/wiki/AI-%E7%BF%BB%E8%AF%91%E6%9C%BA%E5%99%A8%E4%BA%BA-%5BMaintainers%5D)
