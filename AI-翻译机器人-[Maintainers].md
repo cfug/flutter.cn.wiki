@@ -25,7 +25,9 @@ Translator Bot 主仓库：https://github.com/cfug/translator_bot
 等待 Translator Bot 翻译完成后创建 PR，
 维护者需要审查基础格式是否存在问题。
 
-在文档顶部应标注以下提示给用户：
+AI 会默认在文档顶部（元数据的下方）添加 AI 翻译提示，
+但如果遇到整篇文档都是内嵌的内容，就需要维护者手动判定顶部位置，
+并在文档顶部标注以下提示给用户：
 
 ```markdown
 :::note
