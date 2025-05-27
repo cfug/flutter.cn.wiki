@@ -37,8 +37,8 @@ Bot 会默认在文档顶部（元数据的下方）添加 AI 翻译提示，
 :::
 ```
 
-> 评论命令调用示例：https://github.com/cfug/flutter.cn/issues/1534#issuecomment-2893416410  
-> 翻译后的 PR 示例：https://github.com/cfug/flutter.cn/pull/1567  
+> 评论命令调用示例：https://github.com/cfug/flutter.cn/issues/1534#issuecomment-2912225454  
+> 翻译后的 PR 示例：https://github.com/cfug/flutter.cn/pull/1569  
 
 
 [翻译任务]: https://github.com/cfug/flutter.cn/issues?q=is%3Aissue%20state%3Aopen%20label%3A%22Status%3A%20%E5%BE%85%E7%BF%BB%E8%AF%91%22
