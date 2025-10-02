@@ -145,7 +145,7 @@ CSS Text Module Level 4 的 [`text-spacing`](https://www.w3.org/TR/css-text-4/#t
 
 > 嗨！你知道嘛？今天前台的小妹跟我说「喵」了哎！
 > 
-> 核磁共振成像（NMRI）是什么原理都不知道？JFGI！
+> 核磁共振成像是什么原理都不知道？JFGI！
 
 错误：
 
@@ -153,9 +153,9 @@ CSS Text Module Level 4 的 [`text-spacing`](https://www.w3.org/TR/css-text-4/#t
 > 
 > 嗨!你知道嘛?今天前台的小妹跟我说"喵"了哎！
 > 
-> 核磁共振成像 (NMRI) 是什么原理都不知道? JFGI!
+> 核磁共振成像是什么原理都不知道? JFGI!
 > 
-> 核磁共振成像(NMRI)是什么原理都不知道?JFGI!
+> 核磁共振成像是什么原理都不知道?JFGI!
 
 ### 数字使用半角字符
 
