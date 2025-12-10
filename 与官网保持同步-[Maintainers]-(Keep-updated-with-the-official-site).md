@@ -90,6 +90,7 @@ git submodule update --remote
 
 ## Git 处理
 
+<!-- 
 ### 与上游 submodule 同步
 ```
 # 同步最新 submodule 至本地仓库，命令需要手动 Ctrl+C 结束
@@ -104,7 +105,9 @@ git commit
 git push
 ```
 然后向本 repo 发起 pull request。
+-->
 
+<!--
 ### submodule 问题处理
 
 出现这样的问题的时候
@@ -139,6 +142,7 @@ git clone https://github.com/flutter/codelabs examples/codelabs
 ```
 
 执行 `git add .` 即可。
+-->
 
 ## CI 测试报错
 
