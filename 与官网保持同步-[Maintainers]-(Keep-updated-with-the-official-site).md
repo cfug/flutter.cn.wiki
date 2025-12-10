@@ -29,12 +29,13 @@ git pull cfug main
 git push
 # 拉取官方文档仓库，这个时候可能会出现一些冲突和更新等
 git pull flutter main 
-
+```
+<!--
 # 初始化 submodule （每次更新都需要执行）
 git submodule update --init --recursive
 # 同步最新 submodule 至本地仓库
 git submodule update --remote
-```
+-->
 
 如果与官方文档有更新冲突，则可能类似如下输出：
 
