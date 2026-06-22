@@ -25,16 +25,18 @@ Translator Bot 主仓库：https://github.com/cfug/translator_bot
 等待 Translator Bot 翻译完成后创建 PR，
 维护者需要审查基础格式是否存在问题。
 
-Bot 会默认在文档顶部（元数据的下方）添加 AI 翻译提示，  
+Bot 会默认在文档顶部元数据的添加 AI 翻译提示标识，  
 但如果遇到以下情况，Bot 不会添加 AI 翻译提示：
 - 整篇文档都是内嵌的内容（没有顶部元数据位置）
 - 对已翻译过的文档进行补充翻译（文档中存在中文）
 
 这时就需要维护者自行判定是否需要添加 AI 翻译提示给用户：
 ```markdown
-:::note
-本篇文档由 AI 翻译。
-:::
+---
+title: xxx
+description: xxx
+ai-translated: true
+---
 ```
 
 > 评论命令调用示例：https://github.com/cfug/flutter.cn/issues/1534#issuecomment-2912225454  
