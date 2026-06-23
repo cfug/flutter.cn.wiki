@@ -19,7 +19,7 @@ Translator Bot 主仓库：https://github.com/cfug/translator_bot
 
 ```bash
 # /translator-bot 仓库中文件的位置
-/translator-bot ./src/xx.md
+/translator-bot ./sites/docs/src/content/xxx/xxx.md
 ```
 
 等待 Translator Bot 翻译完成后创建 PR，
