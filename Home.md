@@ -38,7 +38,7 @@ Flutter/Dart 开发者们，欢迎你！
 不论背景如何，开源的社区敬重「贡献」和「态度」。
 希望你是那个可以与开源一路同行的人，也希望在这个翻译项目里，你可以收获很多。
 
-请从这份详细的 [翻译协作流程指南文档](https://github.com/cfug/flutter.cn/wiki/%E6%96%87%E6%A1%A3%E7%BF%BB%E8%AF%91%E6%B5%81%E7%A8%8B---Translation-Workflow) 开始。
+请从这份详细的 [翻译协作流程指南文档](https://github.com/cfug/flutter.cn/wiki/%E6%96%87%E6%A1%A3%E7%BF%BB%E8%AF%91%E6%B5%81%E7%A8%8B-(Translation-Workflow)) 开始。
 
 ## 感谢
 
